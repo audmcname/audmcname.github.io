@@ -1,0 +1,11 @@
+---
+layout: post
+title: "12/24/26 "
+category: dailycomic
+tags: comics dailycomic
+---
+![Daily comic]({{ site.baseurl }}/assets/dailycomic/26_12_24.png)
+![Daily comic]({{ site.baseurl }}/assets/dailycomic/26_12_24_2.png)
+
+{% include navigation.html %}
+
